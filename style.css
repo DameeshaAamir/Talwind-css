@@ -1,0 +1,362 @@
+```css
+/* ========================================
+   YOUTUBE CLONE - STYLE.CSS
+   ======================================== */
+
+/* ---------- BASIC RESET ---------- */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #0f0f0f;
+}
+
+
+/* ---------- SCROLLBAR ---------- */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background-color: #999;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background-color: #ffffff;
+}
+
+
+/* ---------- HEADER ---------- */
+
+header {
+    height: 64px;
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+
+/* ---------- YOUTUBE LOGO ---------- */
+
+.youtube-logo {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.youtube-logo i {
+    background-color: #ff0000;
+    color: white;
+    padding: 7px 10px;
+    border-radius: 8px;
+}
+
+
+/* ---------- SEARCH BAR ---------- */
+
+.search-box {
+    display: flex;
+    align-items: center;
+}
+
+.search-box input {
+    width: 450px;
+    height: 40px;
+    border: 1px solid #ccc;
+    border-radius: 20px 0 0 20px;
+    padding: 0 18px;
+    outline: none;
+    font-size: 15px;
+}
+
+.search-box input:focus {
+    border-color: #1c62b9;
+}
+
+.search-box button {
+    height: 40px;
+    width: 65px;
+    border: 1px solid #ccc;
+    border-left: none;
+    border-radius: 0 20px 20px 0;
+    background-color: #f8f8f8;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #eeeeee;
+}
+
+
+/* ---------- SIDEBAR ---------- */
+
+.sidebar {
+    position: fixed;
+    top: 64px;
+    left: 0;
+    bottom: 0;
+    width: 240px;
+    background-color: white;
+    padding: 12px;
+    overflow-y: auto;
+    border-right: 1px solid #eeeeee;
+}
+
+.sidebar a {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 12px 14px;
+    margin-bottom: 3px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #0f0f0f;
+    font-size: 14px;
+}
+
+.sidebar a:hover {
+    background-color: #f2f2f2;
+}
+
+.sidebar a.active {
+    background-color: #f2f2f2;
+    font-weight: bold;
+}
+
+.sidebar hr {
+    border: none;
+    border-top: 1px solid #e5e5e5;
+    margin: 15px 0;
+}
+
+
+/* ---------- MAIN CONTENT ---------- */
+
+.main-content {
+    margin-left: 240px;
+    padding: 85px 25px 30px;
+}
+
+
+/* ---------- CATEGORY BAR ---------- */
+
+.categories {
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    margin-bottom: 25px;
+}
+
+.categories::-webkit-scrollbar {
+    display: none;
+}
+
+.categories button {
+    border: none;
+    background-color: #f2f2f2;
+    padding: 9px 16px;
+    border-radius: 8px;
+    font-weight: 500;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.categories button:hover {
+    background-color: #e5e5e5;
+}
+
+.categories button.active {
+    background-color: #0f0f0f;
+    color: white;
+}
+
+
+/* ---------- VIDEO GRID ---------- */
+
+.video-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px 18px;
+}
+
+
+/* ---------- VIDEO CARD ---------- */
+
+.video-card {
+    cursor: pointer;
+}
+
+.video-card img {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    border-radius: 12px;
+    transition: 0.2s ease;
+}
+
+.video-card:hover img {
+    border-radius: 4px;
+}
+
+
+/* ---------- VIDEO INFORMATION ---------- */
+
+.video-info {
+    display: flex;
+    gap: 12px;
+    margin-top: 10px;
+}
+
+.channel-icon {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    border-radius: 50%;
+}
+
+.video-title {
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 5px;
+}
+
+.channel-name {
+    font-size: 13px;
+    color: #606060;
+}
+
+.video-stats {
+    font-size: 13px;
+    color: #606060;
+    margin-top: 3px;
+}
+
+
+/* ---------- VIDEO TIME ---------- */
+
+.video-thumbnail {
+    position: relative;
+}
+
+.video-time {
+    position: absolute;
+    right: 7px;
+    bottom: 7px;
+    background-color: rgba(0, 0, 0, 0.85);
+    color: white;
+    padding: 3px 6px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+
+
+/* ---------- PROFILE ---------- */
+
+.profile {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #7c3aed;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+
+/* ---------- ICON BUTTONS ---------- */
+
+.icon-button {
+    border: none;
+    background: transparent;
+    font-size: 19px;
+    cursor: pointer;
+    padding: 9px;
+    border-radius: 50%;
+}
+
+.icon-button:hover {
+    background-color: #eeeeee;
+}
+
+
+/* ---------- RESPONSIVE DESIGN ---------- */
+
+@media (max-width: 1200px) {
+
+    .video-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .search-box input {
+        width: 350px;
+    }
+}
+
+
+@media (max-width: 900px) {
+
+    .video-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .sidebar {
+        width: 80px;
+    }
+
+    .sidebar a {
+        flex-direction: column;
+        gap: 5px;
+        font-size: 11px;
+        text-align: center;
+    }
+
+    .sidebar a span {
+        display: block;
+    }
+
+    .main-content {
+        margin-left: 80px;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .video-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        display: none;
+    }
+
+    .main-content {
+        margin-left: 0;
+        padding: 75px 12px 20px;
+    }
+
+    .search-box {
+        display: none;
+    }
+
+    .video-title {
+        font-size: 14px;
+    }
+}
+```
