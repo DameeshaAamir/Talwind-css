@@ -1,9 +1,4 @@
-```css
-/* ========================================
-   YOUTUBE CLONE - STYLE.CSS
-   ======================================== */
 
-/* ---------- BASIC RESET ---------- */
 
 * {
     margin: 0;
@@ -22,7 +17,7 @@ body {
 }
 
 
-/* ---------- SCROLLBAR ---------- */
+
 
 ::-webkit-scrollbar {
     width: 8px;
@@ -38,7 +33,7 @@ body {
 }
 
 
-/* ---------- HEADER ---------- */
+
 
 header {
     height: 64px;
@@ -47,7 +42,6 @@ header {
 }
 
 
-/* ---------- YOUTUBE LOGO ---------- */
 
 .youtube-logo {
     display: flex;
@@ -65,7 +59,6 @@ header {
 }
 
 
-/* ---------- SEARCH BAR ---------- */
 
 .search-box {
     display: flex;
@@ -101,7 +94,6 @@ header {
 }
 
 
-/* ---------- SIDEBAR ---------- */
 
 .sidebar {
     position: fixed;
@@ -151,7 +143,7 @@ header {
 }
 
 
-/* ---------- CATEGORY BAR ---------- */
+
 
 .categories {
     display: flex;
@@ -184,7 +176,7 @@ header {
 }
 
 
-/* ---------- VIDEO GRID ---------- */
+
 
 .video-grid {
     display: grid;
@@ -193,7 +185,7 @@ header {
 }
 
 
-/* ---------- VIDEO CARD ---------- */
+
 
 .video-card {
     cursor: pointer;
@@ -212,7 +204,7 @@ header {
 }
 
 
-/* ---------- VIDEO INFORMATION ---------- */
+
 
 .video-info {
     display: flex;
@@ -246,7 +238,6 @@ header {
 }
 
 
-/* ---------- VIDEO TIME ---------- */
 
 .video-thumbnail {
     position: relative;
@@ -264,7 +255,6 @@ header {
 }
 
 
-/* ---------- PROFILE ---------- */
 
 .profile {
     width: 38px;
@@ -279,7 +269,7 @@ header {
 }
 
 
-/* ---------- ICON BUTTONS ---------- */
+
 
 .icon-button {
     border: none;
@@ -295,7 +285,6 @@ header {
 }
 
 
-/* ---------- RESPONSIVE DESIGN ---------- */
 
 @media (max-width: 1200px) {
 
